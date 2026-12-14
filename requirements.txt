@@ -1,0 +1,11 @@
+# Install torch first: pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+# For the tests' basicsr reference: patch basicsr/data/degradations.py: torchvision.transforms.functional_tensor -> torchvision.transforms.functional
+PySide6
+numpy
+opencv-python
+spandrel
+# basicsr + realesrgan: test reference only (tests/test_hardening.py), not used by the app
+basicsr
+realesrgan
+pyinstaller
+pytest

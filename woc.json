@@ -1,0 +1,10 @@
+{
+  "name": "4K Scaler",
+  "tagline": "Upscales video to 4K on your own GPU. Nothing leaves the machine.",
+  "platform": "Windows",
+  "stack": "Python 3.12, PySide6, PyTorch",
+  "licence": "MIT",
+  "beta": false,
+  "group": null,
+  "site": "https://github.com/Web-Of-Code"
+}
